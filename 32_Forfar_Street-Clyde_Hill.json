@@ -1,0 +1,325 @@
+{
+  "project_id": "68",
+  "created_date": "2021-01-15",
+  "property": {
+    "address": {
+      "street": "32 Forfar Street",
+      "suburb": "Clyde Hill",
+      "city": "Dunedin",
+      "postcode": "9011",
+      "region": "Otago",
+      "country": "New Zealand"
+    },
+    "total_area_m2": 131.66,
+    "living_area_m2": 96.22,
+    "floors": 2,
+    "rooms": 5,
+    "bathrooms": 1,
+    "property_type": "Mid Century",
+    "construction_decade": 1950,
+    "build_quality": "Standard",
+    "stories_description": "House over basement",
+    "occupancy_status": "Occupied"
+  },
+  "inspector": {
+    "name": "Jonno",
+    "company": "prosperbuild.com",
+    "website": "www.prosperbuild.com",
+    "email": "jonno@prosperbuild.com",
+    "phone": "0212440865",
+    "address": "Pine Hill, 9010 Dunedin, Otago, New Zealand"
+  },
+  "inspection_conditions": {
+    "weather": "Sunny",
+    "temperature": "Warm",
+    "soil_condition": "Dry",
+    "people_present": false,
+    "utilities_on": {
+      "electricity": true,
+      "water": true,
+      "gas": true
+    }
+  },
+  "summary": {
+    "overall_condition": "This house overall is slightly better than average, and does present some good improvement options.",
+    "major_issues": [
+      "Roofing tiles are beginning to break down and will require replacement.",
+      "Borer activity is present and requires ongoing professional or comprehensive DIY treatment.",
+      "The bathroom requires renovation in the medium term (3-5 years) due to failing vinyl and ineffective extraction.",
+      "Overgrown vegetation poses a risk to the roof and building envelope.",
+      "A minor plumbing weep was noted under the house."
+    ],
+    "recommendations": [
+      "Urgently trim all trees, shrubs, and vines away from the building.",
+      "Plan for a full roof replacement within the next 10 years.",
+      "Implement an effective borer control program.",
+      "Fix the minor plumbing weep without delay.",
+      "Upgrade the bathroom extractor fan and plan for a full bathroom renovation.",
+      "Upgrade smoke alarms to an interconnected system.",
+      "Consider upgrading the power supply to the garage/workshop.",
+      "Clean and potentially reinstate the ground water control sump."
+    ],
+    "full_notes": "This house is fairly typical for its age. Obviously issues around safe access for section care exist on the road side of the property - these could be managed with a naturals approach, or with ropes, or with fences. I do not suggest undertaking maintenance up here without some protective measures - the fall risk is too great. Traditionally I would start a building report talking about the building - but this one we start talking about the plants - the trees shrubs and vines need a serious trim for the welfare of the building which needs free air movement without the detritus of plant breakdown, and the very real risk of roof tile displacement by invasion from the vines. To the more buildery aspects - Foundations are in good order, though vapour proof barrier would be of benefit. I note a slight weep from one plumbing joint under the house. This is a simple fix, but do not delay. There is (as with all older houses) some borer activity - ongoing professional treatment is recommended, but there are comprehensive DIY treatments available. The caveat is that a borer bomb aerosol every few years is not all that is required for effective borer control. Bathroom vinyl is beginning to loose adhesion by the drain. While still functional, I suggest a plan to renovate bathroom in 3 to 5 years. Consider installation of a glass splash screen by toilet to retain water near drain. Extractor system is in place, but is not effective. Suggest this be upgraded to a more effective unit (150mm, 200+ m3 flow rate). Walls in here are still serviceable, but ceiling is suffering from condensation. Kitchen is functional. I would suggest reviewing the LIM for consents regarding wall removal - given the vintage, these may or may not be present. Windows around the back and side with falls of more than 1 metre, and sill heights of less than 1 metre should ideally have security stays which prevent the window being opened more than 100mm. Smoke alarms are present, but I suggest these be upgraded to a linked system, with a unit installed in the workshop as well to maximise response time if a fire breaks out. Garage, my primary suggestion is consider upgrading the power supply to this area - if everything in there is operated, the draw is quite high for the single circuit. It will also be beneficial to re do the drainage from the retaining wall to the sump to the back yard. The final comment of substance on this house is about the roofing tiles. While still apparently water tight, they are clay tiles, and as some do, they are beginning to break down from the inside out. I suspect you have some time to deal with this, but you can be assured that a roof replacement will be needed - I suggest ten years would be a good timeframe to plan for. Generally speaking, cladding is acceptable, there is a little timber damage on trims on exterior, and inside of ceiling is hard to access due small manhole. Installing a bigger manhole gives options. This house overall is slightly better than average, and does present some good improvement options."
+  },
+  "structural_elements": {
+    "foundations": {
+      "type": "Concrete",
+      "condition": "In good order - no action necessary",
+      "notes": [
+        "Vapour proof barrier would be of benefit."
+      ]
+    },
+    "roof": {
+      "type": "Clay tile",
+      "condition": "Replacement due mid term",
+      "replacement_timeline": "10 years",
+      "building_paper_present": false,
+      "notes": [
+        "Tiles are beginning to break down from the inside out."
+      ]
+    },
+    "exterior_cladding": {
+      "type": "Brick Veneer",
+      "condition": "Acceptable",
+      "point_work_condition": "As expected for age",
+      "notes": [
+        "A little timber damage on trims on exterior."
+      ]
+    },
+    "floor_construction": {
+      "type": "Floating timber"
+    }
+  },
+  "systems_and_utilities": {
+    "electrical": {
+      "mainboard_condition": "Reasonably modern",
+      "inspection_suggested": false,
+      "notes": [
+        "Consider upgrading the power supply to the garage area as the draw is quite high for the single circuit."
+      ]
+    },
+    "plumbing": {
+      "pipe_types": [
+        "Copper",
+        "Buteline",
+        "Galv iron"
+      ],
+      "condition": "Minor weep - call plumber",
+      "sewer_system": "Public",
+      "waste_pipe_material": [
+        "Ceramic",
+        "PVC"
+      ],
+      "stormwater_sewer_separation": "Other",
+      "notes": [
+        "A slight weep from one plumbing joint under the house. This is a simple fix, but do not delay.",
+        "Ground water control sump appears to need clean, and possible reinstatement."
+      ]
+    },
+    "gas": {
+      "present": true,
+      "type": "45kg Bottles",
+      "installation_concerns": false
+    }
+  },
+  "insulation": {
+    "ceiling": {
+      "compliant_rta_hhga": true,
+      "insulation_mm": 120
+    },
+    "subfloor": {
+      "compliant_rta_hhga": true,
+      "r_rating": 1.6
+    },
+    "walls": {
+      "status": "Unlikely"
+    }
+  },
+  "weathertightness_and_moisture": {
+    "moisture_issue_signs": true,
+    "testing_undertaken": "Visual only",
+    "scrim_present": "House postdates scrim",
+    "dux_qest_visible": false,
+    "notes": [
+      "Bathroom ceiling is suffering from condensation.",
+      "Bathroom vinyl is beginning to loose adhesion by the drain."
+    ]
+  },
+  "site_elements": {
+    "orientation_of_living_spaces": "Check Suncalc.net",
+    "site_exposure": "Partially protected",
+    "building_platform_contour": "Mixed slope",
+    "paths_steps_handrails_driveways": "Minor work suggested",
+    "vegetation": "Growing against structure",
+    "retaining_walls_condition": "Good condition",
+    "fencing_condition": "Mixed fencing average condition",
+    "surface_water_control": "Signs of ponding"
+  },
+  "safety_and_compliance": {
+    "smoke_alarms": {
+      "present": true,
+      "notes": "Suggest these be upgraded to a linked system, with a unit installed in the workshop as well to maximise response time if a fire breaks out."
+    },
+    "window_safety": {
+      "notes": "Windows around the back and side with falls of more than 1 metre, and sill heights of less than 1 metre should ideally have security stays which prevent the window being opened more than 100mm."
+    }
+  },
+  "risk_profile_4306": {
+    "wind_zone": "Medium risk Medium wind zone as described by NZS 3604",
+    "number_of_storeys": "Medium risk Two storeys in part",
+    "roof_wall_intersection_design": "Low risk Roof-to-wall intersection fully protected (e.g. hip and gable design roof with eaves)",
+    "eaves_width_at_smallest_point": "Medium risk 450 - 600 mm 1F 600 2F",
+    "envelope_complexity": "Low risk Simple I L T V shape"
+  },
+  "prosper_ratings": {
+    "explanation": "The prosper rating is a percentile score, which allows the house to be compared with the expected condition of a comparable vintage home. 50 is average, Fluctuation within 1 standard deviation is generally unremarkable.",
+    "foundations_score": 65,
+    "cladding_score": 55,
+    "joinery_score": 65,
+    "roof_score": 45,
+    "weathertightness_score": 50,
+    "ongoing_maintenance_cost_score": 50,
+    "ongoing_maintenance_difficulty_score": 55,
+    "renovatability_score": 60,
+    "diy_to_professional_spectrum_score": 55
+  },
+  "insurance_common_questions": {
+    "mainboard_and_wiring_modern": true,
+    "electrical_inspection_suggested": false,
+    "piles_foundations_condition": "In good order - no action necessary",
+    "roofing_status": "replacement due in medium term",
+    "scrim_present": "House postdates scrim",
+    "signs_of_moisture_issue": true,
+    "moisture_testing_undertaken": "Visual only"
+  },
+  "detailed_areas": [
+    {
+      "name": "workshop",
+      "floor_level": "Basement",
+      "area_m2": 17.52,
+      "dimensions_mm": {
+        "width": 3635,
+        "length": 4819,
+        "ceiling_height": 2521
+      },
+      "room_details": null,
+      "features": [
+        {
+          "type": "AWNING WINDOW",
+          "dimensions_mm": {
+            "width": 1219,
+            "height": 1047
+          },
+          "distance_to_floor_mm": 705,
+          "notes": null
+        },
+        {
+          "type": "HINGED DOOR",
+          "dimensions_mm": {
+            "width": 972,
+            "height": 2037
+          },
+          "distance_to_floor_mm": null,
+          "notes": null
+        },
+        {
+          "type": "HINGED DOOR",
+          "dimensions_mm": {
+            "width": 972,
+            "height": 2037
+          },
+          "distance_to_floor_mm": null,
+          "notes": null
+        }
+      ],
+      "notes": []
+    },
+    {
+      "name": "Bathroom",
+      "floor_level": "Ground Floor",
+      "area_m2": 4.34,
+      "dimensions_mm": {
+        "width": 1708,
+        "length": 2539,
+        "ceiling_height": 2697
+      },
+      "room_details": null,
+      "features": [
+        {
+          "type": "SHOWER COPPER",
+          "dimensions_mm": null,
+          "distance_to_floor_mm": null,
+          "notes": "Some delamination of vinyl at drain outlet. Suggest install glass splash screen beside toilet."
+        },
+        {
+          "type": "TOILET",
+          "dimensions_mm": {
+            "width": 500,
+            "height": 911,
+            "depth": 900
+          },
+          "distance_to_floor_mm": null,
+          "notes": null
+        },
+        {
+          "type": "PEDESTAL SINK",
+          "dimensions_mm": {
+            "width": 600,
+            "height": 965,
+            "depth": 460
+          },
+          "distance_to_floor_mm": null,
+          "notes": null
+        },
+        {
+          "type": "CASEMENT WINDOW",
+          "dimensions_mm": {
+            "width": 747,
+            "height": 1302
+          },
+          "distance_to_floor_mm": 1060,
+          "notes": null
+        },
+        {
+          "type": "HINGED DOOR",
+          "dimensions_mm": {
+            "width": 786,
+            "height": 2067
+          },
+          "distance_to_floor_mm": 41,
+          "notes": null
+        }
+      ],
+      "notes": [
+        "Suggest upgrade of extractor."
+      ]
+    },
+    {
+      "name": "Outbuilding",
+      "floor_level": "Ground Floor",
+      "area_m2": 8.74,
+      "dimensions_mm": {
+        "width": 3498,
+        "length": 2500,
+        "ceiling_height": null
+      },
+      "room_details": {
+        "smoke_alarm_in_room": false,
+        "secondary_wall_lining_material": "No",
+        "visible_scrim": "No"
+      },
+      "features": [
+        {
+          "type": "POCKET DOOR",
+          "dimensions_mm": {
+            "width": 800,
+            "height": 2040
+          },
+          "distance_to_floor_mm": null,
+          "notes": null
+        }
+      ],
+      "notes": []
+    }
+  ]
+}

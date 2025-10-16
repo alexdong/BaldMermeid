@@ -1,0 +1,411 @@
+{
+  "project_id": "30052501",
+  "created_date": "2025-05-30",
+  "property": {
+    "address": {
+      "street": "54 Rhodes Terrace",
+      "suburb": "Dunedin",
+      "city": "Dunedin",
+      "postcode": "9010",
+      "region": "Otago Region",
+      "country": "NZ"
+    },
+    "total_area_m2": 177.88,
+    "living_area_m2": 127.17,
+    "floors": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "property_type": "Villa",
+    "construction_decade": 1910,
+    "build_quality": "Quality",
+    "stories_description": "1",
+    "occupancy_status": "Occupied"
+  },
+  "inspector": {
+    "name": "Jonno Daley",
+    "company": "prosperbuild.com",
+    "website": "www.prosperbuild.com",
+    "email": "jonno@prosperbuild.com",
+    "phone": "021 244 0865",
+    "address": "Pine Hill, 9010 Dunedin, Otago, New Zealand"
+  },
+  "inspection_conditions": {
+    "weather": "Sunny",
+    "temperature": "Cold",
+    "soil_condition": "Damp",
+    "people_present": false,
+    "utilities_on": {
+      "electricity": true,
+      "water": true,
+      "gas": false
+    }
+  },
+  "summary": {
+    "overall_condition": "as expected for its age, Tidily kept reduces maintenance cost",
+    "major_issues": [
+      "The laundry shed is to be rebuilt",
+      "Surface borer evident",
+      "Access stairs have sagged",
+      "Shed up back is too close to boundary"
+    ],
+    "recommendations": [
+      "Eliminate draughts and complete double glazing",
+      "Borer treatment is a standard recommendation for all older houses",
+      "Trimming exterior vegetation may be beneficial to reduce moisture",
+      "Seal the roof of the garage and consider fitting handrails",
+      "Remove the chimney tree, check chimney plaster, paint, and cap unused parts"
+    ],
+    "full_notes": "Grand old villa - with a very original laundry and shed, which is slightly less grand. The balance of the report is generally written as if the laundry space is excluded to avoid undue catastrophisation - assume the laundry shed is to be rebuilt - there are options within the house if needed to have an interim laundry - back door is the most logical. Interior is generally very tidy - floors are level, some surface borer evident but not to the point of failure where examined - note replacements are typically on an as needed basis, rather than complete and thorough - borer typically only attack sapwood - treatment is a standard recommendation for all older houses. Kitchen is tidy - with room to improve function and layout if desired. Bathroom is well done, but it appears there is still room to improve vapour control - either heat, or containment are the options. Insulating exterior walls thoroughly may improve this - it is possible to insulate from exterior if patience and care is applied - as the interior has been well tidied, this may be a better approach. Trimming exterior, with even some reshaping, may be beneficial to reduce moisture in proximity to house, which will improve a few aspects of warmth, durability and liveability. Power lines run through some bushes - trimming these up and ensuring they stay clear is a good idea. Access stairs - been in place since world war 2 - so has sagged a little - there may be options for remedy - resin injection comes to mind. Suggest sealing the roof of the garage, and consider fitting handrails. Weatherboards - a fair few areas to tidy, mostly paint and care will bring the house back to sharp. Roofing is new enough that a coat of paint - or more specifically a high build high polymer product will buy a significant aesthetic improvement, and a rousing dose of durability. Suggest removing the chimney tree, checking chimney plaster, painting, and capping the unused parts. Shed up back is too close to boundary - ideally should be its own height away - there is no active search for these, nor enforcement, unless a complaint is made. Overall - access is super fun, but the land, the larger than average villa gives a good baseline - completing a tidy exterior renovation - if sharp, with good care to quasi originality, can drive significant value. Work to do, but good potential out the other end, and entirely liveable in the meantime."
+  },
+  "structural_elements": {
+    "foundations": {
+      "type": "Concrete and timber piles",
+      "condition": "In good order - no action necessary",
+      "notes": [
+        "Partial access",
+        "Viewed from vent"
+      ]
+    },
+    "roof": {
+      "type": "Long run iron",
+      "condition": "Good, suggest improvement",
+      "replacement_timeline": "Approximately 30 years old",
+      "building_paper_present": true,
+      "notes": [
+        "Roof could be improved by coating - some work has been done, internal gutter is likely newer.",
+        "Fixings are Tek Screws."
+      ]
+    },
+    "exterior_cladding": {
+      "type": "Weatherboard",
+      "condition": "Minor rot - isolated",
+      "point_work_condition": null,
+      "notes": [
+        "Rot tends to breed rot - thus repair should be carried out as soon as possible to avoid much more significant work. Paint should follow as soon as possible thereafter."
+      ]
+    },
+    "floor_construction": {
+      "type": "Floating timber"
+    }
+  },
+  "systems_and_utilities": {
+    "electrical": {
+      "mainboard_condition": "Acceptable",
+      "inspection_suggested": true,
+      "notes": [
+        "Supply type is Overhead, Seperate neutral and phase (consider upgrade).",
+        "Wiring not super tidy, but all done."
+      ]
+    },
+    "plumbing": {
+      "pipe_types": [
+        "Copper",
+        "Butyline"
+      ],
+      "condition": "No action necessary",
+      "sewer_system": "Council mains",
+      "waste_pipe_material": [
+        "PVC"
+      ],
+      "stormwater_sewer_separation": "No apparent issues",
+      "notes": [
+        "Hot water type is Mains cylinder.",
+        "Leak from trap has swollen back of drawer, not wet at present, possibly historic."
+      ]
+    },
+    "gas": {
+      "present": false,
+      "type": null,
+      "installation_concerns": false
+    }
+  },
+  "insulation": {
+    "ceiling": {
+      "compliant_rta_hhga": true,
+      "insulation_mm": 120
+    },
+    "subfloor": {
+      "compliant_rta_hhga": true,
+      "r_rating": null
+    },
+    "walls": {
+      "status": "Not able to check"
+    }
+  },
+  "weathertightness_and_moisture": {
+    "moisture_issue_signs": false,
+    "testing_undertaken": "Not specified",
+    "scrim_present": "None visible",
+    "dux_qest_visible": false,
+    "notes": [
+      "Vapour proof barrier - subfloor: Further investigation needed."
+    ]
+  },
+  "site_elements": {
+    "orientation_of_living_spaces": "Check Suncalc.net",
+    "site_exposure": "Partially protected",
+    "building_platform_contour": "Mostly level, Minor slope",
+    "paths_steps_handrails_driveways": "Consider redevelopment",
+    "vegetation": "Suggest trim - 30cm clearance",
+    "retaining_walls_condition": "As expected",
+    "fencing_condition": "Average Condition, Timber, Hedge, Wire",
+    "surface_water_control": "Potential to be damp, consider additional drainage"
+  },
+  "safety_and_compliance": {
+    "smoke_alarms": {
+      "present": true,
+      "notes": "Current units, Consider improvement. It is a strong recommendation to have wireless linked smoke alarms, including a heat sensor in the kitchen, and smoke sensors in all bedrooms and habitable spaces."
+    },
+    "window_safety": {
+      "notes": "Note black mould on window - aluminium is likely not thermally broken, so is cold, hits dew point readily when showering, and is high enough to be difficult to clean and dry. Powered window opener is covered by rcd at mainboard."
+    }
+  },
+  "risk_profile_4306": {
+    "wind_zone": "Refer to https://www.branz.co.nz/branz-maps-zones/",
+    "number_of_storeys": "Low risk One storey",
+    "roof_wall_intersection_design": "Low risk Roof-to-wall intersection fully protected (e.g. hip and gable design roof with eaves)",
+    "eaves_width_at_smallest_point": "High risk 100 – 450 450-600 2F",
+    "envelope_complexity": "Medium risk angular curved 1 cladding"
+  },
+  "prosper_ratings": {
+    "explanation": "Prosper ratings offer a percentile score, which allows the house to be compared with the expected condition of a comparable vintage home. 50 is average expected, Fluctuation within 20 points is generally unremarkable.",
+    "foundations_score": 60,
+    "cladding_score": 45,
+    "joinery_score": 50,
+    "roof_score": 55,
+    "weathertightness_score": 55,
+    "ongoing_maintenance_cost_score": 60,
+    "ongoing_maintenance_difficulty_score": 65,
+    "renovatability_score": 75,
+    "diy_to_professional_spectrum_score": null
+  },
+  "insurance_common_questions": {
+    "mainboard_and_wiring_modern": true,
+    "electrical_inspection_suggested": true,
+    "piles_foundations_condition": "In good order - no action necessary",
+    "roofing_status": "Suggest improvement",
+    "scrim_present": "None visible",
+    "signs_of_moisture_issue": false,
+    "moisture_testing_undertaken": "No risk factors"
+  },
+  "detailed_areas": [
+    {
+      "name": "Garden Shed",
+      "floor_level": "Ground Floor",
+      "area_m2": null,
+      "dimensions_mm": null,
+      "room_details": null,
+      "features": [],
+      "notes": [
+        "Shed on boundary - small piles, flooring shows some damage, no spouting, no edge flashings.",
+        "Shed up back is too close to boundary - ideally should be its own height away - there is no active search for these, nor enforcement, unless a complaint is made."
+      ]
+    },
+    {
+      "name": "Bathroom",
+      "floor_level": "Ground Floor",
+      "area_m2": 4.03,
+      "dimensions_mm": {
+        "width": 2270,
+        "length": 1770,
+        "ceiling_height": 3350
+      },
+      "room_details": {
+        "smoke_alarm_in_room": false,
+        "secondary_wall_lining_material": null,
+        "visible_scrim": "Not visible"
+      },
+      "features": [
+        {
+          "type": "RECTANGULAR SHOWER",
+          "dimensions_mm": null,
+          "distance_to_floor_mm": null,
+          "notes": "Given ambient temperature, and condensation evidence - consider fitting a shower dome, this should reduce humidity, and therefore reduce condensation and mould potential - while slightly increasing interior heat retention/reducing energy required to heat."
+        },
+        {
+          "type": "AWNING WINDOW",
+          "dimensions_mm": null,
+          "distance_to_floor_mm": null,
+          "notes": "Note black mould on window - aluminium is likely not thermally broken, so is cold, hits dew point readily when showering, and is high enough to be difficult to clean and dry. Powered window opener is covered by rcd at mainboard."
+        },
+        {
+          "type": "RECTANGULAR SINK (WALL MOUNTED)",
+          "dimensions_mm": null,
+          "distance_to_floor_mm": null,
+          "notes": "Leak from trap has swollen back of drawer, not wet at present, possibly historic."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "name": "Bedroom",
+      "floor_level": "Ground Floor",
+      "area_m2": 9.66,
+      "dimensions_mm": {
+        "width": 3630,
+        "length": 2660,
+        "ceiling_height": 3350
+      },
+      "room_details": null,
+      "features": [],
+      "notes": []
+    },
+    {
+      "name": "Bedroom",
+      "floor_level": "Ground Floor",
+      "area_m2": 17.96,
+      "dimensions_mm": {
+        "width": 5150,
+        "length": 3900,
+        "ceiling_height": 3350
+      },
+      "room_details": null,
+      "features": [],
+      "notes": []
+    },
+    {
+      "name": "Bedroom",
+      "floor_level": "Ground Floor",
+      "area_m2": 12.78,
+      "dimensions_mm": {
+        "width": 3270,
+        "length": 3910,
+        "ceiling_height": 3350
+      },
+      "room_details": null,
+      "features": [],
+      "notes": []
+    },
+    {
+      "name": "Garage",
+      "floor_level": "Ground Floor",
+      "area_m2": 19.74,
+      "dimensions_mm": {
+        "width": 5760,
+        "length": 3430,
+        "ceiling_height": 3350
+      },
+      "room_details": null,
+      "features": [],
+      "notes": []
+    },
+    {
+      "name": "Hallway",
+      "floor_level": "Ground Floor",
+      "area_m2": 16.97,
+      "dimensions_mm": {
+        "width": 9770,
+        "length": 2990,
+        "ceiling_height": 3350
+      },
+      "room_details": null,
+      "features": [
+        {
+          "type": "AIR CONDITIONER",
+          "notes": "Panasonic, MODEL NO. CS-E18DFEW, PRODUCTION DATE 2011.07."
+        },
+        {
+          "type": "BREAKER BOX",
+          "notes": "Modern MCBs observed."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "name": "Kitchen",
+      "floor_level": "Ground Floor",
+      "area_m2": 17.55,
+      "dimensions_mm": {
+        "width": 4670,
+        "length": 3970,
+        "ceiling_height": 3350
+      },
+      "room_details": null,
+      "features": [],
+      "notes": [
+        "Kitchen is tidy - with room to improve function and layout if desired."
+      ]
+    },
+    {
+      "name": "Living Room",
+      "floor_level": "Ground Floor",
+      "area_m2": 24.74,
+      "dimensions_mm": {
+        "width": 4240,
+        "length": 6370,
+        "ceiling_height": 3350
+      },
+      "room_details": null,
+      "features": [
+        {
+          "type": "WOOD STOVE",
+          "notes": "PIONEER, SERIAL NUMBER 140961"
+        },
+        {
+          "type": "AIR CONDITIONER",
+          "notes": "DAIKIN, MODEL FTXS50BVMA"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "name": "Outbuilding",
+      "floor_level": "Ground Floor",
+      "area_m2": 7.98,
+      "dimensions_mm": {
+        "width": 2500,
+        "length": 3190,
+        "ceiling_height": 3350
+      },
+      "room_details": null,
+      "features": [
+        {
+          "type": "DRYER",
+          "notes": null
+        }
+      ],
+      "notes": [
+        "This is an original laundry and shed. The report assumes this will be rebuilt."
+      ]
+    },
+    {
+      "name": "Porch",
+      "floor_level": "Ground Floor",
+      "area_m2": 17.77,
+      "dimensions_mm": {
+        "width": 6290,
+        "length": 7370,
+        "ceiling_height": 3350
+      },
+      "room_details": null,
+      "features": [],
+      "notes": []
+    },
+    {
+      "name": "Toilet",
+      "floor_level": "Ground Floor",
+      "area_m2": 1.28,
+      "dimensions_mm": {
+        "width": 1250,
+        "length": 1020,
+        "ceiling_height": 3350
+      },
+      "room_details": null,
+      "features": [],
+      "notes": []
+    },
+    {
+      "name": "Vestibule",
+      "floor_level": "Ground Floor",
+      "area_m2": 2.04,
+      "dimensions_mm": {
+        "width": 1240,
+        "length": 1640,
+        "ceiling_height": 3350
+      },
+      "room_details": null,
+      "features": [],
+      "notes": []
+    }
+  ]
+}

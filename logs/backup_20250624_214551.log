@@ -1,0 +1,11 @@
+2025-06-24 21:45:51,444 - magicplan_backup - ℹ️ INFO - 📋 Logging initialized - File: logs/backup_20250624_214551.log
+2025-06-24 21:45:51,446 - magicplan_backup - ℹ️ INFO - 🎯 Log level: INFO
+2025-06-24 21:45:51,447 - magicplan_backup - ℹ️ INFO - 🔧 MagicPlan client initialized for customer 5ce89136...
+2025-06-24 21:45:51,447 - magicplan_backup - ℹ️ INFO - 🔌 Setting up HTTP session with authentication headers
+2025-06-24 21:45:51,504 - magicplan_backup - ℹ️ INFO - ✅ HTTP session established
+2025-06-24 21:45:51,505 - magicplan_backup - ℹ️ INFO - 🗺️  Fetching plan for project: 00062d2e-628f-4984-aa85-6f4e71b22b2a
+2025-06-24 21:45:55,139 - magicplan_backup - ℹ️ INFO - 🌐 GET https://cloud.magicplan.app/api/v2/projects/00062d2e-628f-4984-aa85-6f4e71b22b2a/plan → 200 ✅
+2025-06-24 21:45:55,144 - magicplan_backup - ℹ️ INFO - ✅ Successfully parsed plan: 13032503 (15 rooms)
+2025-06-24 21:45:55,145 - magicplan_backup - ℹ️ INFO - 🔌 Closing HTTP session
+2025-06-24 21:45:55,145 - magicplan_backup - ℹ️ INFO - ✅ HTTP session closed
+2025-06-24 21:45:55,146 - magicplan_backup - ℹ️ INFO - 📊 Total API requests made: 1

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:apidocs.magicplan.app)",
+      "Bash(uv pip install:*)",
+      "Bash(uv python install:*)",
+      "Bash(uv venv:*)",
+      "Bash(source:*)"
+    ],
+    "deny": []
+  }
+}

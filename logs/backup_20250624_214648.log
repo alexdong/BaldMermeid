@@ -1,0 +1,57 @@
+2025-06-24 21:46:48,350 - magicplan_backup - ℹ️ INFO - 📋 Logging initialized - File: logs/backup_20250624_214648.log
+2025-06-24 21:46:48,352 - magicplan_backup - ℹ️ INFO - 🎯 Log level: DEBUG
+2025-06-24 21:46:48,353 - magicplan_backup - 🔍 DEBUG - 🔄 Entering MagicPlanClient.__init__(customer_id=5ce89136..., base_url=https://cloud.magicplan.app/api/v2)
+2025-06-24 21:46:48,353 - magicplan_backup - 🔍 DEBUG - 🔬 Variable state in MagicPlanClient.__init__:
+2025-06-24 21:46:48,354 - magicplan_backup - 🔍 DEBUG -    • customer_id = 5ce89136...
+2025-06-24 21:46:48,354 - magicplan_backup - 🔍 DEBUG -    • base_url = https://cloud.magicplan.app/api/v2
+2025-06-24 21:46:48,354 - magicplan_backup - 🔍 DEBUG -    • request_count = 0
+2025-06-24 21:46:48,354 - magicplan_backup - ℹ️ INFO - 🔧 MagicPlan client initialized for customer 5ce89136...
+2025-06-24 21:46:48,355 - magicplan_backup - 🔍 DEBUG - 🔄 Entering MagicPlanClient.__aenter__()
+2025-06-24 21:46:48,355 - magicplan_backup - ℹ️ INFO - 🔌 Setting up HTTP session with authentication headers
+2025-06-24 21:46:48,408 - magicplan_backup - ℹ️ INFO - ✅ HTTP session established
+2025-06-24 21:46:48,408 - magicplan_backup - 🔍 DEBUG - 🔄 Exiting MagicPlanClient.__aenter__ → str
+2025-06-24 21:46:48,409 - magicplan_backup - 🔍 DEBUG - 🔄 Entering get_project_files(project_id=00062d2e-628f-4984-aa85-6f4e71b22b2a)
+2025-06-24 21:46:48,409 - magicplan_backup - ℹ️ INFO - 📁 Fetching files for project: 00062d2e-628f-4984-aa85-6f4e71b22b2a
+2025-06-24 21:46:48,409 - magicplan_backup - 🔍 DEBUG - 📄 Fetching files page 1 for project 00062d2e-628f-4984-aa85-6f4e71b22b2a
+2025-06-24 21:46:48,410 - magicplan_backup - 🔍 DEBUG - 🌐 Making GET request to https://cloud.magicplan.app/api/v2/projects/00062d2e-628f-4984-aa85-6f4e71b22b2a/files?page=1
+2025-06-24 21:46:48,410 - magicplan_backup - 🔍 DEBUG - 🔢 Request count: 1
+2025-06-24 21:46:49,616 - magicplan_backup - ℹ️ INFO - 🌐 GET https://cloud.magicplan.app/api/v2/projects/00062d2e-628f-4984-aa85-6f4e71b22b2a/files?page=1 → 200 ✅
+2025-06-24 21:46:49,616 - magicplan_backup - 🔍 DEBUG - 📦 Response size: 14355 bytes
+2025-06-24 21:46:49,617 - magicplan_backup - 🔍 DEBUG - 📁 Extracted 10 files from 'data' wrapper
+2025-06-24 21:46:49,617 - magicplan_backup - 🔍 DEBUG - 📊 Files page 1/2
+2025-06-24 21:46:49,619 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 1: 13032503 Report.pdf (3736371 bytes)
+2025-06-24 21:46:49,619 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 2: b6db5fc0-5937-4eb6-b901-c314aad2a2eb.jpg (369959 bytes)
+2025-06-24 21:46:49,620 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 3: 25adaf14-1ceb-4a2a-887f-2c13973cec58.jpg (356744 bytes)
+2025-06-24 21:46:49,620 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 4: 83ed7693-ff4f-4360-aec4-e9fc697c6c70.jpg (289257 bytes)
+2025-06-24 21:46:49,620 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 5: eaedaeef-3abc-42e8-9376-cb42c0e4c7f2.jpg (330898 bytes)
+2025-06-24 21:46:49,621 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 6: 4175eaf7-c68b-4351-9228-8ce86e56dd94.jpg (377813 bytes)
+2025-06-24 21:46:49,621 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 7: fb33d147-3b76-41b5-87ed-ef3add0f0ec5.jpg (408135 bytes)
+2025-06-24 21:46:49,622 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 8: 85aa3ca3-a4a4-4fa1-9992-ffa30ee9fd3e.jpg (359143 bytes)
+2025-06-24 21:46:49,622 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 9: b90f70e1-fdee-4c21-a577-b57bcad0bb68.jpg (452817 bytes)
+2025-06-24 21:46:49,623 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 10: ea1960ac-be06-4270-80d7-cf50190e0016.jpg (345697 bytes)
+2025-06-24 21:46:49,623 - magicplan_backup - 🔍 DEBUG - 📄 Fetching files page 2 for project 00062d2e-628f-4984-aa85-6f4e71b22b2a
+2025-06-24 21:46:49,623 - magicplan_backup - 🔍 DEBUG - 🌐 Making GET request to https://cloud.magicplan.app/api/v2/projects/00062d2e-628f-4984-aa85-6f4e71b22b2a/files?page=2
+2025-06-24 21:46:49,624 - magicplan_backup - 🔍 DEBUG - 🔢 Request count: 2
+2025-06-24 21:46:50,067 - magicplan_backup - ℹ️ INFO - 🌐 GET https://cloud.magicplan.app/api/v2/projects/00062d2e-628f-4984-aa85-6f4e71b22b2a/files?page=2 → 200 ✅
+2025-06-24 21:46:50,068 - magicplan_backup - 🔍 DEBUG - 📦 Response size: 10072 bytes
+2025-06-24 21:46:50,068 - magicplan_backup - 🔍 DEBUG - 📁 Extracted 7 files from 'data' wrapper
+2025-06-24 21:46:50,069 - magicplan_backup - 🔍 DEBUG - 📊 Files page 2/2
+2025-06-24 21:46:50,069 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 1: 7ea4b393-2033-4e88-be02-ddcd79c7a8c2.jpg (470628 bytes)
+2025-06-24 21:46:50,069 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 2: ed038071-927d-41e7-ab95-c5b55ca3070b.jpg (876414 bytes)
+2025-06-24 21:46:50,070 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 3: c67ae6b0-2f79-4076-a56c-23369e4558dc.jpg (654468 bytes)
+2025-06-24 21:46:50,070 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 4: 70173b2a-08a2-42eb-9b95-253da7e344b0.jpg (1202385 bytes)
+2025-06-24 21:46:50,071 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 5: 20061b83-4841-4c92-a2f6-702a92a62d08.jpg (556451 bytes)
+2025-06-24 21:46:50,071 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 6: plan.thumb (37780 bytes)
+2025-06-24 21:46:50,072 - magicplan_backup - 🔍 DEBUG - ✅ Parsed file 7: 6d316083-7558-42ff-9a05-e385ac1d432f.jpg (545699 bytes)
+2025-06-24 21:46:50,072 - magicplan_backup - 🔍 DEBUG - 🔬 Variable state in get_project_files complete:
+2025-06-24 21:46:50,073 - magicplan_backup - 🔍 DEBUG -    • project_id = 00062d2e-628f-4984-aa85-6f4e71b22b2a
+2025-06-24 21:46:50,073 - magicplan_backup - 🔍 DEBUG -    • total_files = 17
+2025-06-24 21:46:50,073 - magicplan_backup - 🔍 DEBUG -    • pages_fetched = 2
+2025-06-24 21:46:50,074 - magicplan_backup - 🔍 DEBUG -    • first_file = 13032503 Report.pdf
+2025-06-24 21:46:50,074 - magicplan_backup - ℹ️ INFO - ✅ Successfully parsed 17 files across 2 pages
+2025-06-24 21:46:50,074 - magicplan_backup - 🔍 DEBUG - 🔄 Exiting get_project_files → [17 items]
+2025-06-24 21:46:50,075 - magicplan_backup - 🔍 DEBUG - 🔄 Entering MagicPlanClient.__aexit__()
+2025-06-24 21:46:50,075 - magicplan_backup - ℹ️ INFO - 🔌 Closing HTTP session
+2025-06-24 21:46:50,076 - magicplan_backup - ℹ️ INFO - ✅ HTTP session closed
+2025-06-24 21:46:50,076 - magicplan_backup - ℹ️ INFO - 📊 Total API requests made: 2
+2025-06-24 21:46:50,076 - magicplan_backup - 🔍 DEBUG - 🔄 Exiting MagicPlanClient.__aexit__
